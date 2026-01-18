@@ -1,6 +1,6 @@
 # 👋 Hello / Здравствуйте!
 
-We are glad to welcome you. Please select your language to proceed with the hiring process.
+We are glad to welcome you. Please select your language to proceed with the hiring process.Press the button "Start here"
 Мы рады вас приветствовать. Пожалуйста, выберите язык, чтобы продолжить процесс отбора.
 
 ---
