@@ -7,7 +7,6 @@ We are glad to welcome you. Please select your language to proceed with the hiri
 
 # [🇺🇸 ENGLISH: Start Here](start-en-md.md)
 
-# [🇷🇺 РУССКИЙ: Начать здесь](start-ru-md.md)
 
 ---
 
