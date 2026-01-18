@@ -18,7 +18,7 @@ We're not looking for a freelancer for a one-time project — **we're looking fo
 
 ### 💼 How It Works:
 
-1. **First project** — trial period (3-10 days)
+1. First project - check your quality
 2. If everything is done with quality and on time →
 3. **Permanent collaboration:** 2-6 applications every month
 
@@ -199,6 +199,8 @@ _"We hire people we can trust, not those we need to control"_
 
 No long Zoom meetings. No big Excel reports.
 Your report is a **Commit**. Your meeting is correspondence in **Issue**.
+
+
 
 ## 🎯 Getting Started: Simple Steps
 
